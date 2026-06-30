@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - FoodGo!</title>
+    <meta name="description" content="Política de privacidad de FoodGo!. Infórmate sobre cómo procesamos tus datos de salud y alimentación de forma 100% segura y privada.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-glow glow-top"></div>
+    <div class="bg-glow glow-bottom"></div>
+
+    <header>
+        <a href="index.html" class="logo" id="nav-logo">
+            FoodGo<span class="logo-leaf">!</span>
+        </a>
+        <nav>
+            <a href="index.html" id="nav-home">Inicio</a>
+            <a href="privacy.html" class="active" id="nav-privacy">Privacidad</a>
+        </nav>
+    </header>
+
+    <main class="privacy-container">
+        <div class="privacy-header">
+            <div class="badge">Privacidad y Seguridad</div>
+            <h1>Política de Privacidad</h1>
+            <p class="subtitle">Última actualización: 1 de julio de 2026</p>
+        </div>
+
+        <article class="privacy-content">
+            <div class="alert-box">
+                <p>En FoodGo!, tu privacidad es nuestro principio fundamental. No vendemos tus datos, no mostramos publicidad y procesamos tu información de salud localmente en tu dispositivo siempre que es posible.</p>
+            </div>
+
+            <section id="data-collection">
+                <h2>1. Recopilación de Información</h2>
+                <p>
+                    FoodGo! recopila y procesa datos para ayudarte a monitorizar tu nutrición y hábitos saludables. Esta información se divide en:
+                </p>
+                <ul>
+                    <li><strong>Datos de Alimentación:</strong> Nombres de comidas, ingredientes, porciones y marcas de tiempo que registras en el diario.</li>
+                    <li><strong>Datos Físicos e Historial de Salud:</strong> Edad, nivel de actividad física diaria, peso e historial de ejercicio.</li>
+                    <li><strong>Sincronización con Apple Health:</strong> Si otorgas los permisos correspondientes, la app lee mediciones de salud (como frecuencia cardíaca en reposo, variabilidad de frecuencia cardíaca y análisis de sueño) y escribe datos nutricionales directamente en tu base de datos de Apple Health.</li>
+                </ul>
+            </section>
+
+            <section id="ai-processing">
+                <h2>2. Procesamiento con Inteligencia Artificial (IA)</h2>
+                <p>
+                    El análisis de tus fotos de comida y textos en lenguaje natural se gestiona bajo estrictas medidas de seguridad y privacidad:
+                </p>
+                <ul>
+                    <li><strong>Procesamiento Local (Apple Intelligence):</strong> En dispositivos compatibles, la interpretación lingüística y el procesamiento de tus platos se realiza de manera 100% local en tu hardware, de forma completamente privada y sin salir de tu dispositivo.</li>
+                    <li><strong>Procesamiento en la Nube mediante OpenRouter:</strong> En dispositivos no compatibles con procesamiento local, utilizamos la pasarela de procesamiento seguro <strong>OpenRouter</strong> para enrutar los análisis de imágenes y textos hacia modelos lingüísticos de última generación (como Google Gemini o Anthropic Claude).</li>
+                    <li><strong>Anonimización de Peticiones:</strong> Cuando enviamos datos a OpenRouter para calcular macronutrientes o generar recetas, **nunca** adjuntamos información que pueda identificarte (como nombres, correos, ubicaciones o identificadores de tu dispositivo). Los datos enviados se limitan estrictamente a la descripción del plato, la imagen o los ingredientes de la nevera.</li>
+                    <li><strong>Políticas de No Retención:</strong> OpenRouter cuenta con políticas de retención de datos estrictas, garantizando que el contenido de tus análisis no se almacena para entrenar modelos públicos ni se comparte con terceros con fines comerciales o publicitarios.</li>
+                </ul>
+            </section>
+
+            <section id="dynamic-pricing">
+                <h2>3. Evaluación de Precios y Onboarding</h2>
+                <p>
+                    FoodGo! utiliza un sistema dinámico de puntos basado en tu perfil del onboarding (edad, frecuencia del Apple Watch, cantidad de datos registrados en Apple Health, objetivos físicos e intenciones) para calcular de forma justa el nivel de precio/tarifa de suscripción que mejor se adapte al uso que darás a la aplicación.
+                </p>
+                <p>
+                    Este cálculo se realiza de manera interna e inmediata en tu dispositivo a través del gestor del perfil del usuario y se traduce en una solicitud de producto de App Store (StoreKit). Estos puntos de perfil no se transmiten ni se usan para perfiles publicitarios de terceros.
+                </p>
+            </section>
+
+            <section id="data-storage">
+                <h2>4. Almacenamiento y Sincronización</h2>
+                <p>
+                    Tus datos se guardan de forma local en la base de datos de la aplicación y se sincronizan a través de tu cuenta privada de iCloud (mediante Apple CloudKit) en un contenedor seguro (`iCloud.alma`). Solo tú tienes acceso a esta información y el desarrollador no puede leer tus datos de salud ni tu historial de comidas.
+                </p>
+            </section>
+
+            <section id="third-parties">
+                <h2>5. Servicios de Terceros</h2>
+                <p>
+                    FoodGo! incluye una opción oculta de integración con el supermercado Mercadona para consultar precios de artículos de alimentación de forma interactiva. Esta característica está desactivada por defecto y solo transmite el código postal a la API de distribución del supermercado en caso de ser activada voluntariamente por el usuario.
+                </p>
+            </section>
+
+            <section id="user-rights">
+                <h2>6. Tus Derechos</h2>
+                <p>
+                    Puedes eliminar todo tu historial de alimentos, peso y objetivos directamente desde la pantalla de Ajustes de la aplicación en cualquier momento. Al borrar la aplicación o eliminar los datos, estos desaparecerán de tu base de datos y de tu almacenamiento de iCloud de forma inmediata y definitiva.
+                </p>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="privacy.html">Política de Privacidad</a>
+            </div>
+            <p>© 2026 FoodGo!. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
